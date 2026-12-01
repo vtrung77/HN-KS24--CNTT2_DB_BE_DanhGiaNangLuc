@@ -7,7 +7,7 @@ public record MovieShowtimeResponse(
         Long id,
         String roomName,
         LocalDateTime startTime,
-        Integer price,
+        Long price,
         Integer availableSeats
 ) {
     public static MovieShowtimeResponse from(Showtime showtime) {
